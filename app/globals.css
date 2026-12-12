@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { background: radial-gradient(ellipse at top, #14503c, #0f3d2e 60%); }
+.flake { position: fixed; top: -10px; color: #fff; opacity: .7; pointer-events: none; animation: fall linear infinite; }
+@keyframes fall { to { transform: translateY(105vh) translateX(30px); } }
+@media (prefers-reduced-motion: reduce) { .flake { display: none; } * { scroll-behavior: auto !important; } }
+html { scroll-behavior: smooth; }
+:focus-visible { outline: 3px solid #d9a441; outline-offset: 2px; }
+.pop { animation: pop .55s both; }
+@keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.98); } }
+@media (prefers-reduced-motion: reduce) { .pop { animation: none; } }
